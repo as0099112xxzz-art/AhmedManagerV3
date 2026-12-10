@@ -1,0 +1,3 @@
+ppython-telegram-bot[webhooks]>=20.0
+python-dotenv
+flask
